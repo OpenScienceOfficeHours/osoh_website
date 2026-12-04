@@ -50,10 +50,11 @@ QIAamp DNA Mini Kit: how to extract human DNA from buccal samples.
 <orange>Gabriel A. Devenyi, Project Lead <br> Douglas Neuroinformatics Platform, Mallar Chakravarty, Director</orange>
 The Douglas Neuroinformatics Platform (DNP) is a computing system living within the Douglas Research Centre (DRC) and providing informatics resources to the research community. The mission of the DNP is to support the DRC community by providing technical support and expertise to enable measurement-based care and compute-focused research. Our goal is that all members of the DRC have easy and reliable access to state-of-the art experience, software, training, computation, and storage solutions.
 
-<orange>James Randolph, PhD Student and Dk Alakwe<br> Couturier Lab: Deconstructing cancer. Rebuilding treatments. <br> 
+<orange>James Randolph, PhD Student and Dk Alakwe<br> Couturier Lab: Deconstructing cancer. Rebuilding treatments. </orange>
 Studying glioblastomas across scales – from genes and cells to tissue – reveals how microscopic programs shape their macroscopic behaviour. We use single-cell and spatial multi-omic technologies to deconstruct these tumors into their cellular and molecular building blocks – mapping the programs that define how malignant, immune, and stromal cells interact within their tissue environment.
 
 <orange>Shobina Premachandran, Research Assistant  <br> La Piana Lab: The White Matter Interdisciplinary Team.</orange>
+
 Our research goals are 
 
 1. To identify new forms of adult hereditary white matter disorders and their causal genes.
@@ -63,9 +64,11 @@ Our research goals are
 3. To define novel diagnostic pointers and imaging biomarkers in hereditary spastic paraparesis and ataxias by investigating the presence of white matter abnormalities.
 
 <orange>Ruwan Bedeir, PhD Candidate  <br> La Piana Lab: The White Matter Interdisciplinary Team. </orange>
+
 From oligodendrocytes to neurological findings to an international network: how to wield open science practices at every step while studying rare diseases.
 
 <orange>Anna Flores, Outrach Manager, and Valerio Piscopo, Research Assistant <br> The Early Drug Development Unit: A Local Platform with a Global Outreach. </orange>
+
 At the EDDU, we practice open science, sharing scientific knowledge and resources with the community while following the highest standards in research. We believe success comes through collaboration, accelerating new therapies for patients living with brain disorders.
 
 
