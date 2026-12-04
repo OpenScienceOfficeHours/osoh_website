@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Open Tools Lab Tours
+title: Open Science Lab Tours
 author: 
 categories:
 image: assets/images/icons_big/wet_labs_dec.svg
@@ -44,13 +44,13 @@ Homecage monitoring: bring the lab to the cage.
 <orange>Eric Carmichael, Research Assistant <br> Sylvain Williams’ Lab:  investigating how large population of neurons underlie memory function, and memory dysfunction in Alzheimer's Disease. </orange>
 The MiniDrive: an Open Source Solution for Simultaneous in vivo Calcium Imaging and Electrophysiology.
 
-<orange>Hannah Hyland, MSc Student and <br> Silveira Lab: Early life adversity and the co-morbidity between metabolic and psychiatric disease <br> Dominic , RA <br> Meaney Lab: Biological basis of vulnerability for psychopathology </orange>
+<orange>Hannah Hyland, MSc Student<br> Silveira Lab: Early life adversity and the co-morbidity between metabolic and psychiatric disease <br> DomDominic Ludovice, RA <br> Meaney Lab: Biological basis of vulnerability for psychopathology </orange>
 QIAamp DNA Mini Kit: how to extract human DNA from buccal samples.
 
 <orange>Gabriel A. Devenyi, Project Lead <br> Douglas Neuroinformatics Platform, Mallar Chakravarty, Director</orange>
 The Douglas Neuroinformatics Platform (DNP) is a computing system living within the Douglas Research Centre (DRC) and providing informatics resources to the research community. The mission of the DNP is to support the DRC community by providing technical support and expertise to enable measurement-based care and compute-focused research. Our goal is that all members of the DRC have easy and reliable access to state-of-the art experience, software, training, computation, and storage solutions.
 
-<orange>James Randolph, PhD Student and <br> Couturier Lab: Deconstructing cancer. Rebuilding treatments. <br> 
+<orange>James Randolph, PhD Student and Dk Alakwe<br> Couturier Lab: Deconstructing cancer. Rebuilding treatments. <br> 
 Studying glioblastomas across scales – from genes and cells to tissue – reveals how microscopic programs shape their macroscopic behaviour. We use single-cell and spatial multi-omic technologies to deconstruct these tumors into their cellular and molecular building blocks – mapping the programs that define how malignant, immune, and stromal cells interact within their tissue environment.
 
 <orange>Shobina Premachandran, Research Assistant  <br> La Piana Lab: The White Matter Interdisciplinary Team.</orange>
